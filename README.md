@@ -4,7 +4,7 @@
 
 Text-to-speech with non-verbal vocalization tags, in Mandarin and English
 
-[![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b)](#citation)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.35660-b31b1b)](https://arxiv.org/abs/2611.35660)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-yellow)](https://huggingface.co/airguoqiang/TCG-VoxCPM2)
 [![Demo](https://img.shields.io/badge/Demo-Audio%20samples-0d6b63)](https://coding-sharks.github.io/TCG-VoxCPM2-demo/)
 [![License](https://img.shields.io/badge/License-Non--commercial-blue)](LICENSE)
@@ -13,8 +13,8 @@ Text-to-speech with non-verbal vocalization tags, in Mandarin and English
 
 </div>
 
-TCG-VoxCPM2 is the model of the paper *Where More Than Which: Distilling Tag-Contrastive Guidance for Non-Verbal
-Vocalizations*. Write tags such as `[laugh]`, `[sigh]` or `[cough]` in the text, and the model voices them where they
+TCG-VoxCPM2 is the model of the paper [*Where More Than Which: Distilling Tag-Contrastive Guidance for Non-Verbal
+Vocalizations*](https://arxiv.org/abs/2611.35660). Write tags such as `[laugh]`, `[sigh]` or `[cough]` in the text, and the model voices them where they
 stand. It is fine-tuned from the
 [NVVSpeech Challenge Track-2 baseline](https://huggingface.co/NVVSpeech-Challenge/NVVSpeech-Challenge-Track2-Baseline)
 (VoxCPM2, 2B) and decodes like any VoxCPM2 model. Audio samples are on the [demo page](https://coding-sharks.github.io/TCG-VoxCPM2-demo/).
@@ -68,7 +68,20 @@ The model's own Chinese tokens for these 16 tags, such as `[笑声]`, also work;
 
 ## Citation
 
-The paper will be available on arXiv soon; the BibTeX entry will be added here.
+If you find this work useful, please cite:
+
+```bibtex
+@misc{hu2026where,
+  title         = {Where More Than Which: Distilling Tag-Contrastive Guidance for Non-Verbal Vocalizations},
+  author        = {Hu, Guoqiang and Peng, Yizhou and Liu, Changsong and Chao, Yi-Wen and Wang, Yuxi and Wu, Yihao and
+                   Wu, Mengjun and Zhang, Qianen and Lyu, Chenyang and Chng, Eng Siong},
+  year          = {2026},
+  eprint        = {2611.35660},
+  archivePrefix = {arXiv},
+  primaryClass  = {eess.AS},
+  url           = {https://arxiv.org/abs/2611.35660}
+}
+```
 
 ## License
 

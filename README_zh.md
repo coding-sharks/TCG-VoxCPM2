@@ -4,7 +4,7 @@
 
 支持非语言声音标签的中英文语音合成
 
-[![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b)](#引用)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.35660-b31b1b)](https://arxiv.org/abs/2611.35660)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-yellow)](https://huggingface.co/airguoqiang/TCG-VoxCPM2)
 [![Demo](https://img.shields.io/badge/Demo-Audio%20samples-0d6b63)](https://coding-sharks.github.io/TCG-VoxCPM2-demo/)
 [![License](https://img.shields.io/badge/License-Non--commercial-blue)](LICENSE)
@@ -13,7 +13,7 @@
 
 </div>
 
-TCG-VoxCPM2 是论文 *Where More Than Which: Distilling Tag-Contrastive Guidance for Non-Verbal Vocalizations* 的模型。
+TCG-VoxCPM2 是论文 [*Where More Than Which: Distilling Tag-Contrastive Guidance for Non-Verbal Vocalizations*](https://arxiv.org/abs/2611.35660) 的模型。
 在文本中写入 `[laugh]`、`[sigh]`、`[cough]` 等标签，模型会在标签位置发出对应的声音。模型基于
 [NVVSpeech 挑战赛 Track 2 基线](https://huggingface.co/NVVSpeech-Challenge/NVVSpeech-Challenge-Track2-Baseline)（VoxCPM2，2B）微调，推理方式与 VoxCPM2 相同。试听样例见 [demo 页面](https://coding-sharks.github.io/TCG-VoxCPM2-demo/)。
 
@@ -66,7 +66,20 @@ wav = model.generate(text=text, cfg_value=2.0, inference_timesteps=10, max_len=6
 
 ## 引用
 
-论文即将发布在 arXiv，届时在这里补充 BibTeX。
+如果本工作对你有帮助，请引用：
+
+```bibtex
+@misc{hu2026where,
+  title         = {Where More Than Which: Distilling Tag-Contrastive Guidance for Non-Verbal Vocalizations},
+  author        = {Hu, Guoqiang and Peng, Yizhou and Liu, Changsong and Chao, Yi-Wen and Wang, Yuxi and Wu, Yihao and
+                   Wu, Mengjun and Zhang, Qianen and Lyu, Chenyang and Chng, Eng Siong},
+  year          = {2026},
+  eprint        = {2611.35660},
+  archivePrefix = {arXiv},
+  primaryClass  = {eess.AS},
+  url           = {https://arxiv.org/abs/2611.35660}
+}
+```
 
 ## 许可
 
